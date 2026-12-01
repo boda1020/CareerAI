@@ -13,7 +13,7 @@ class AppTheme {
         surface: AppColors.background,
         error: AppColors.error,
       ),
-      textTheme: GoogleFonts.interTextTheme(),
+      // textTheme: GoogleFonts.interTextTheme(),
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.background,
         elevation: 0,
@@ -31,7 +31,7 @@ class AppTheme {
         seedColor: AppColors.primary,
         brightness: Brightness.dark,
       ),
-      textTheme: GoogleFonts.interTextTheme(ThemeData.dark().textTheme),
+      // textTheme: GoogleFonts.interTextTheme(ThemeData.dark().textTheme),
     );
   }
 }

@@ -6,9 +6,8 @@ import 'core/theme/app_theme.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  
-  // NOTE: Firebase initialization requires google-services.json for Android 
-  // and GoogleService-Info.plist for iOS.
+
+  // Temporarily commented out to allow UI testing without google-services.json
   // await Firebase.initializeApp();
 
   runApp(
